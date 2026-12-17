@@ -1,4 +1,4 @@
-﻿test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,LAB-03 should be accepted because it follows the asset ID format,LAB-03 is present in the asset register,PASS,Asset Register.csv , cell A4
-T02,Missing or empty input,Blank asset ID should be rejected.,Excel detected the blank input(TRUE).,PASS,"Asset Register.csv, H3, formula =ISBLANK(G3)"
-T03,Constraint violation,LAB-1 should fail the six-character ID length check,Excel returned FALSE,PASS,"Asset Register.csv , cell H2, formula =LEN(G2)=6"
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,LAB-03 should be accepted because it follows the asset ID format,LAB-03 is present in the asset register,PASS,"Asset Register.xlsx, cell A4"
+T02,Missing or empty input,Blank asset ID should be detected as missing,Excel detected the blank input (TRUE),PASS,"Asset Register.xlsx, cell H3; formula =ISBLANK(G3)"
+T03,Constraint violation,LAB-1 should fail the six-character ID length check,Excel returned FALSE,PASS,"Asset Register.xlsx, cell H2; formula =LEN(G2)=6"
