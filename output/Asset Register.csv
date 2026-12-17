@@ -1,4 +1,4 @@
 ﻿Asset ID,Owner,Owner Status,Source,Notes,Test Asset ID,Test Results
 LAB-01,,Not provided,practice-data.csv,"Asset identifier only; no description supplied",,LAB-1,FALSE
-LAB-02,,Not provided,practice-data.csv,"Asset identifier only; no description supplied",,TRUE
+LAB-02,,Not provided,practice-data.csv,"Asset identifier only; no description supplied",,,TRUE
 LAB-03,,Not provided,practice-data.csv,"Asset identifier only; no description supplied",,
