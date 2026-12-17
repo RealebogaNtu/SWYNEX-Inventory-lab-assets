@@ -1,8 +1,8 @@
-﻿Item; Findings
-Total event records;24
-Unique assets;3
-Asset1;LAB-01
-Asset2;LAB-02
-Asset3;LAB-03
-Owner information;Not provided
-Asset description;Not provided
+﻿Item, Findings
+Total event records,24
+Unique assets,3
+Asset1,LAB-01
+Asset2,LAB-02
+Asset3,LAB-03
+Owner information,Not provided
+Asset description,Not provided
